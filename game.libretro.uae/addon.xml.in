@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <addon id="game.libretro.uae"
 		name="Commodore - Amiga (PUAE)"
-		version="5.3.1.106"
+		version="5.3.1.107"
 		provider-name="UAE Team">
 	<requires>
 		<import addon="game.libretro" version="1.0.0"/>
@@ -21,7 +21,7 @@
 		<savestate_features>serialized</savestate_features>
 	</extension>
 	<extension point="xbmc.addon.metadata">
-		<license>GPLv2</license>
+		<license>GPL-2.0-only</license>
 		<platform>@PLATFORM@</platform>
 		<source>https://github.com/kodi-game/game.libretro.uae</source>
 		<assets>

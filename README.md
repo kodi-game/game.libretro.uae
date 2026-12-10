@@ -8,7 +8,7 @@ Most games require a version of the Amiga Kickstart ROM. However, some old games
 
 ### License
 
-GPLv2
+GPL-2.0-only
 
 ### Icon
 
