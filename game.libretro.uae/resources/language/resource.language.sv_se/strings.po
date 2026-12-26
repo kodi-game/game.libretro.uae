@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.uae\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2021-05-14 05:39i\n"
-"PO-Revision-Date: 2026-12-26 09:41+0000\n"
+"PO-Revision-Date: 2026-12-26 11:48+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-uae/sv_se/>\n"
 "Language: sv_se\n"
@@ -2857,11 +2857,11 @@ msgstr "Långsamt RAM-minne"
 
 msgctxt "#30802"
 msgid "Z2 Fast RAM"
-msgstr "Z2 Snabbt RAM-minne"
+msgstr "Z2 snabbt RAM-minne"
 
 msgctxt "#30803"
 msgid "Z3 Fast RAM"
-msgstr "Z3 Snabbt RAM-minne"
+msgstr "Z3 snabbt RAM-minne"
 
 msgctxt "#30804"
 msgid "CPU Model"
@@ -2913,7 +2913,7 @@ msgstr "Emulering av diskettljud"
 
 msgctxt "#30816"
 msgid "Floppy Sound Mute Ejected"
-msgstr "Diskettljud tyst utmatning"
+msgstr "Tysta diskettljud när disketten matats ut"
 
 msgctxt "#30817"
 msgid "Floppy Sound Type"
@@ -2933,7 +2933,7 @@ msgstr "Videostandard"
 
 msgctxt "#30821"
 msgid "Pixel Aspect Ratio"
-msgstr "Bildförhållande per bildpunkt"
+msgstr "Bildpunktsförhållande"
 
 msgctxt "#30822"
 msgid ""
@@ -2993,7 +2993,7 @@ msgstr "Färgdjup"
 
 msgctxt "#30834"
 msgid "Automatic Load Fast-Forward"
-msgstr "Automatisk inläsning snabbspolning"
+msgstr "Automatisk snabbspolning vid inläsning"
 
 msgctxt "#30835"
 msgid "Floppy Speed"
@@ -3065,15 +3065,15 @@ msgstr "Analog spak-mus"
 
 msgctxt "#30851"
 msgid "Analog Stick Mouse Deadzone"
-msgstr "Dödzon för analog spak-mus"
+msgstr "Dödzon för mus med analogspak"
 
 msgctxt "#30852"
 msgid "Left Analog Stick Mouse Speed"
-msgstr "Mushastighet för vänster analog spak"
+msgstr "Mushastighet för vänster analogspak"
 
 msgctxt "#30853"
 msgid "Right Analog Stick Mouse Speed"
-msgstr "Mushastighet för höger analog spak"
+msgstr "Mushastighet för höger analogspak"
 
 msgctxt "#30854"
 msgid "D-Pad Mouse Speed"
@@ -3089,7 +3089,7 @@ msgstr "Fysisk mus"
 
 msgctxt "#30857"
 msgid "Keyboard Pass-through"
-msgstr "Genomströmning av tangentbord"
+msgstr "Genomsläpp av tangentbordsinmatning"
 
 msgctxt "#30858"
 msgid "Keyrah Keypad Mappings"
@@ -3097,7 +3097,7 @@ msgstr "Mappningar för Keyrah-tangentbord"
 
 msgctxt "#30859"
 msgid "Turbo Fire"
-msgstr "Turbo-avfyrning"
+msgstr "Turbofyrning"
 
 msgctxt "#30860"
 msgid "Turbo Button"
@@ -3125,11 +3125,11 @@ msgstr "Alternativ för CD32-kontrollens frontknappar"
 
 msgctxt "#30866"
 msgid "Toggle Turbo Fire"
-msgstr "Växla turboavfyrning"
+msgstr "Växla turbofyrning"
 
 msgctxt "#30867"
 msgid "Toggle Save Disk"
-msgstr "Växla sparningsdisk"
+msgstr "Växla sparskiva"
 
 msgctxt "#30868"
 msgid "Toggle Aspect Ratio"
@@ -3209,47 +3209,47 @@ msgstr "R3"
 
 msgctxt "#30887"
 msgid "Left Analog > Up"
-msgstr "Vänster analog > Upp"
+msgstr "Vänster analogspak > Upp"
 
 msgctxt "#30888"
 msgid "Left Analog > Down"
-msgstr "Vänster analog > Ner"
+msgstr "Vänster analogspak > Ner"
 
 msgctxt "#30889"
 msgid "Left Analog > Left"
-msgstr "Vänster analog > Vänster"
+msgstr "Vänster analogspak > Vänster"
 
 msgctxt "#30890"
 msgid "Left Analog > Right"
-msgstr "Vänster analog > Höger"
+msgstr "Vänster analogspak > Höger"
 
 msgctxt "#30891"
 msgid "Right Analog > Up"
-msgstr "Höger analog > Upp"
+msgstr "Höger analogspak > Upp"
 
 msgctxt "#30892"
 msgid "Right Analog > Down"
-msgstr "Höger analog > Ner"
+msgstr "Höger analogspak > Ner"
 
 msgctxt "#30893"
 msgid "Right Analog > Left"
-msgstr "Höger analog > Vänster"
+msgstr "Höger analogspak > Vänster"
 
 msgctxt "#30894"
 msgid "Right Analog > Right"
-msgstr "Höger analog > Höger"
+msgstr "Höger analogspak > Höger"
 
 msgctxt "#30895"
 msgid "Virtual KBD Theme"
-msgstr "Virtuellt KBD-tema"
+msgstr "Tema för virtuellt tangentbord"
 
 msgctxt "#30896"
 msgid "Virtual KBD Transparency"
-msgstr "Virtuell KBD-genomskinlighet"
+msgstr "Virtuella tangentbordets genomskinlighet"
 
 msgctxt "#30897"
 msgid "Virtual KBD Dimming"
-msgstr "Virtuell KBD-dimning"
+msgstr "Nedtoning av virtuellt tangentbord"
 
 msgctxt "#30898"
 msgid "Statusbar Mode"
