@@ -27,6 +27,7 @@
 		<assets>
 			<icon>resources/icon.png</icon>
 		</assets>
+		<summary lang="ca_ES">Commodore - Amiga (PUAE)</summary>
 		<summary lang="cs_CZ">Commodore - Amiga (PUAE)</summary>
 		<summary lang="da_DK">Commodore - Amiga (PUAE)</summary>
 		<summary lang="de_DE">Commodore – Amiga (PUAE)</summary>
@@ -37,6 +38,7 @@
 		<summary lang="ru_RU">Commodore — Amiga (PUAE)</summary>
 		<summary lang="sv_SE">Commodore - Amiga (PUAE)</summary>
 		<summary lang="zh_CN">Commodore - Amiga (PUAE)</summary>
+		<description lang="ca_ES">UAE vol dir «Ubiquitous Amiga Emulator» (emulador d&apos;Amiga ubic).[CR][CR]La majoria dels jocs necessiten una versió de la ROM Kickstart de l&apos;Amiga. Tot i això, alguns jocs antics funcionen amb l&apos;emulació de ROM integrada.</description>
 		<description lang="cs_CZ">UAE znamená Ubiquitous Amiga Emulator.[CR][CR]Většina her vyžaduje některou verzi ROM Amiga Kickstart. Některé staré hry ale fungují i s vestavěnou emulací ROM.</description>
 		<description lang="da_DK">UAE står for Ubiquitous Amiga Emulator.[CR][CR]De fleste spil kræver en version af Amiga Kickstart ROM. Nogle gamle spil vil dog fungere med den indbyggede ROM-emulering.</description>
 		<description lang="de_DE">UAE steht für den Ubiquitous Amiga Emulator[CR][CR]Die meisten Spiele benötigen eine Version des Amiga Kickstart-ROM. Einige alte Spiele funktionieren jedoch auch mit der eingebauten ROM-Emulation.</description>
